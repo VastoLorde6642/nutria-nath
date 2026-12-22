@@ -12,7 +12,7 @@ function isSecret(k: string) {
 export const secretKey = isSecret(key);
 export const supabase = url && key && !secretKey ? createClient(url, key) : null;
 
-export type Table = 'nn_patients' | 'nn_menus' | 'nn_exercises';
+export type Table = 'nn_patients' | 'nn_menus' | 'nn_exercises' | 'nn_foods';
 
 export async function list<T>(table: Table): Promise<T[]> {
   const rows: any[] = [];

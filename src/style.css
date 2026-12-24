@@ -31,3 +31,6 @@ input[type=checkbox]{accent-color:#7fb383}
 
 /* Títulos: Outfit (geométrica, parecida a Grift) */
 h1,h2,h3,h4,.brand b,.mealcard span{font-family:'Outfit',sans-serif;letter-spacing:-.01em}
+
+footer .love{display:block;margin-top:8px;font-size:13px;font-weight:700;color:#2f5d3a}.login footer{padding:0}
+@media(max-width:1100px){.main:has(.withaside) footer{padding-bottom:125px}}

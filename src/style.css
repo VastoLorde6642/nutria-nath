@@ -16,3 +16,15 @@
 .secondary,.uploadbtn{background:#e6f1e7;color:#2f5d3a}
 input:focus,select:focus{outline:2px solid #7fb383;outline-offset:1px}
 input[type=checkbox]{accent-color:#7fb383}
+
+/* Panel fijo "Así va tu plan" y distribución por comidas */
+.withaside{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:18px;align-items:start}.content{min-width:0}
+.planaside{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;background:#fff;border:1px solid #e4eee5;border-radius:16px;padding:18px;box-shadow:0 8px 24px rgba(47,93,58,.08)}
+.planaside h3{margin:0 0 14px;color:#2f5d3a}.bar{margin-bottom:15px}.barhead{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#50594f;margin-bottom:6px}
+.track{height:8px;border-radius:8px;background:#e9f0ea;overflow:hidden}.fill{height:100%;background:#7fb383;transition:width .25s}.bar.cho .fill{background:#d39a6a}.bar.protein .fill{background:#5f8f9b}.bar.fat .fill{background:#c2ae52}.bar .fill.over{background:#b94a3b}.bar small{font-size:10px;color:#5f6b61}
+.mealhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:12px}
+.mealcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:9px;margin-bottom:18px}
+.mealcard{background:#fff;border:1px solid #e4eee5;border-radius:12px;padding:11px;font-size:10px;color:#5f6b61;display:grid;gap:3px}.mealcard span{font-weight:700;font-size:12px;color:#2f5d3a}.mealcard em{font-style:normal;font-size:9px}.mealcard b{font-size:19px;color:#2b3a2e}.mealcard b small{font-size:10px}
+.mealtable th,.mealtable td{padding:8px 5px}.mealtable .portion{width:52px}.mealtable td:first-child{position:sticky;left:0;background:#fff;white-space:normal;min-width:100px}
+.left{color:#8a5a22!important}.left.over{color:#b23a2c!important}.left.done{color:#2f5d3a!important}
+@media(max-width:1100px){.withaside{display:block}.planaside{position:fixed;top:auto;left:0;right:0;bottom:0;z-index:20;border-radius:14px 14px 0 0;padding:10px 14px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;box-shadow:0 -4px 18px rgba(47,93,58,.16)}.planaside h3{display:none}.bar{margin:0}.barhead{display:grid;gap:2px;font-size:10px}.bar small{font-size:9px}.content{padding-bottom:110px}}
